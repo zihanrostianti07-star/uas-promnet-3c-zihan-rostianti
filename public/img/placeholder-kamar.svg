@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Foto kamar belum tersedia">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f3a8f"/>
+      <stop offset="1" stop-color="#1d2358"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <g fill="none" stroke="#c9a24b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <path d="M220 360v-70a30 30 0 0 1 30-30h300a30 30 0 0 1 30 30v70"/>
+    <path d="M190 400v-40h420v40"/>
+    <path d="M190 400v30M610 400v30"/>
+    <path d="M250 260v-30a20 20 0 0 1 20-20h100a20 20 0 0 1 20 20v30"/>
+    <path d="M410 260v-30a20 20 0 0 1 20-20h100a20 20 0 0 1 20 20v30"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#e8eaf7">Hotel Indigo Bandung</text>
+  <text x="400" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#c9a24b" letter-spacing="4">FOTO KAMAR</text>
+</svg>

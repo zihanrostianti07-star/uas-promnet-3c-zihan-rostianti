@@ -1,0 +1,194 @@
+/* Tambahan kecil di atas template Eduleb (dipanggil setelah style.css) */
+
+/* Logo teks pengganti logo Eduleb */
+.site-logo { width: auto; }
+.site-brand {
+    display: block;
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 1.05;
+    color: #1d2358;
+    text-decoration: none;
+}
+.site-brand small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #c9a24b;
+    font-weight: 600;
+}
+.site-brand:hover { color: #525fe1; }
+
+/* Badge jumlah keranjang di menu */
+.cart-count {
+    display: inline-block;
+    min-width: 18px;
+    padding: 0 5px;
+    margin-left: 4px;
+    border-radius: 10px;
+    background: #f26b65;
+    color: #fff;
+    font-size: 11px;
+    line-height: 18px;
+    text-align: center;
+}
+
+/* Kartu kamar (memakai .single_course milik Eduleb) */
+.single_course .single_c_img img {
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+}
+.single_course .kamar-meta { padding: 0 15px; }
+.single_course .kamar-meta p { display: inline-block; margin: 0 6px 6px; font-size: 14px; }
+.single_course .kamar-aksi { padding: 0 15px 20px; }
+
+/* Panel putih untuk keranjang, checkout, riwayat, detail, dan form login */
+.hotel-panel {
+    background: #fff;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 10px 15px 18px rgba(23, 23, 36, 0.05);
+}
+.hotel-panel h5 { font-weight: 700; margin-bottom: 18px; }
+
+.hotel-table { width: 100%; }
+.hotel-table th { font-weight: 700; font-size: 14px; white-space: nowrap; }
+.hotel-table td, .hotel-table th { vertical-align: middle; }
+
+.room-hero-img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* Ubin fasilitas di beranda */
+.facility-tile {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px 18px;
+    height: 100%;
+    text-align: center;
+    box-shadow: 10px 15px 18px rgba(23, 23, 36, 0.04);
+}
+.facility-tile i { font-size: 30px; color: #525fe1; }
+.facility-tile h6 { margin: 12px 0 6px; font-weight: 700; }
+.facility-tile p { font-size: 13px; margin: 0; color: #6b6f85; }
+
+/* Foto kamar unggulan di hero beranda */
+.hero-room-img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 10px 15px 30px rgba(23, 23, 36, 0.15);
+}
+
+/* Tombol kecil dan tombol outline agar serasi dengan .btn_one */
+.btn_one.btn-sm-hotel { padding: 8px 18px; font-size: 14px; }
+button.btn_one { cursor: pointer; }
+
+.alert-hotel { border-radius: 10px; }
+
+/* =====================================================================
+   TEMA ELEGAN HITAM + EMAS
+   ===================================================================== */
+:root {
+    --ink: #0c0c0e;
+    --gold: #c9a24b;
+    --gold-light: #e0bd6a;
+    --gold-dark: #9a7424;
+    --ivory: #faf7f2;
+    --ivory-2: #f1ece2;
+    --line: #e7e1d6;
+}
+body { background: var(--ivory); color: #4a4a52; }
+a { color: var(--ink); }
+a:hover { color: var(--gold-dark); }
+::selection { background: var(--gold); color: var(--ink); }
+.section-title h2, .hotel-panel h4, .hotel-panel h5 { color: var(--ink); }
+[style*="#525fe1"] { color: var(--gold-dark) !important; }
+.bg-primary { background-color: var(--ink) !important; }
+.preloaders { background: var(--ink); }
+.loader::after, .loader::before { border-color: var(--gold); }
+.topcontrol { background: var(--ink); border-color: var(--gold); color: var(--gold); }
+.topcontrol:hover { background: var(--gold); color: var(--ink); }
+.btn_one { background: var(--gold); border: 1px solid var(--gold); color: var(--ink); border-radius: 3px; }
+.btn_one:hover, .btn_one:focus { background: var(--ink); border-color: var(--ink); color: var(--gold); }
+#navigation, #navigation.navbar-fixed { background: var(--ink); border-bottom: 1px solid rgba(201,162,75,.28); box-shadow: none; opacity: 1; animation: none; }
+@media only screen and (min-width: 961px) {
+    #navigation, #navigation.navbar-fixed { position: sticky; top: 0; width: 100%; z-index: 999; }
+}
+#main-menu ul li a { color: #f3efe6; }
+#main-menu ul li a:hover, #main-menu ul li a:focus { color: var(--gold); }
+.header-btn { color: #f3efe6; }
+.header-btn:hover, .header-btn:focus { color: var(--gold); }
+.site-brand { color: #fff; }
+.site-brand:hover { color: var(--gold); }
+.site-brand small { color: var(--gold); }
+.cart-count { background: var(--gold); color: var(--ink); }
+#sm_menu_ham span, #sm_menu_ham.open span { background-color: var(--gold); }
+.home_bg.hb_height {
+    height: auto; min-height: 0; padding: 90px 0 150px;
+    background-image: radial-gradient(circle at 85% 20%, rgba(201,162,75,.16), transparent 45%), linear-gradient(135deg, #0c0c0e 0%, #17171b 60%, #0c0c0e 100%) !important;
+    background-size: cover !important;
+}
+.home_bg .hero-text h1 { padding-top: 0; font-size: 56px; line-height: 64px; color: #fff; }
+.home_bg .hero-text h1 span { display: block; color: var(--gold); }
+.home_bg .hero-text p { width: 90%; color: rgba(255,255,255,.72); }
+@media only screen and (max-width: 480px) {
+    .home_bg .hero-text h1 { font-size: 36px; line-height: 44px; }
+    .home_bg.hb_height { padding: 60px 0 90px; }
+}
+.home_si { border-radius: 3px; border: 1px solid transparent; }
+.home_si:focus { border: 1px solid var(--gold) !important; }
+.home_sb button { background: var(--gold); color: var(--ink); border-radius: 3px; }
+.home_sb button:hover { background: var(--gold-light); color: var(--ink); }
+.hero-text-img { position: relative; right: auto; bottom: auto; }
+.hero-text-img img, .hero-room-img {
+    display: block; width: 100%; max-height: 400px; object-fit: cover;
+    border-radius: 6px; border: 1px solid rgba(201,162,75,.45); box-shadow: 0 25px 50px rgba(0,0,0,.45);
+}
+@media only screen and (max-width: 991px) { .hero-text-img { display: none; } }
+.home_ps {
+    bottom: auto; left: auto; top: 18px; right: 18px; width: 210px;
+    background: var(--ink); border: 1px solid var(--gold); border-radius: 4px; box-shadow: 0 15px 30px rgba(0,0,0,.35);
+}
+.home_ps span { background: rgba(201,162,75,.15); color: var(--gold); }
+.home_ps h2 { color: #fff; }
+.home_ps p { color: rgba(255,255,255,.65); }
+.count_area { margin-top: -75px; }
+.single-counter { border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 12px 30px rgba(12,12,14,.08); }
+.single-counter h2 { color: var(--ink); }
+.sc_one, .sc_two, .sc_three, .sc_four { color: var(--gold-dark); background: var(--ivory-2); }
+.single_course { border-radius: 6px; border: 1px solid var(--line); box-shadow: 0 10px 24px rgba(12,12,14,.05); }
+.single_course .single_c_img img { border-radius: 6px 6px 0 0; }
+.single_c_img span { background: var(--ink); color: var(--gold); border-radius: 3px; }
+.single_course:hover .single_c_img span { background: var(--gold); color: var(--ink); }
+.single_course h4 a:hover { color: var(--gold-dark); }
+.single_course i { color: var(--gold); }
+.single_course p span { color: var(--gold-dark); }
+.single_course .price { color: var(--gold-dark); }
+.single_course:hover .price { color: var(--ink); }
+section[style*="#f5f6fd"] { background: var(--ivory-2) !important; }
+.facility-tile { border: 1px solid var(--line); border-radius: 6px; box-shadow: none; background: #fff; }
+.facility-tile i { color: var(--gold-dark); }
+.facility-tile h6 { color: var(--ink); }
+.hotel-panel { border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 10px 24px rgba(12,12,14,.05); }
+.room-hero-img { border-radius: 6px; }
+.section-top { background: linear-gradient(135deg, #0c0c0e 0%, #17171b 100%); padding-top: 70px; padding-bottom: 60px; border-bottom: 3px solid var(--gold); }
+.section-top-title h1 { color: #fff; }
+.section-top-title ul li { color: rgba(255,255,255,.7) !important; }
+.section-top-title ul li a { color: var(--gold) !important; }
+.section-top-title ul li a:hover { color: var(--gold-light) !important; }
+.footer { background: var(--ink); }
+.single_footer h4 { color: #fff; }
+.single_footer p { color: rgba(255,255,255,.65); }
+.single_footer ul li a { color: rgba(255,255,255,.75); }
+.single_footer ul li a:hover { color: var(--gold); }
+.sf_contact span { color: var(--gold); }
+.foot_copy { background: #050506; }
+.foot_copy p { color: rgba(255,255,255,.55); }
