@@ -29,14 +29,7 @@ class Kamar extends Model
         return $this->belongsTo(TipeKamar::class, 'tipe_kamar_id');
     }
 
-    /**
-     * Accessor foto_url (seperti cover_url pada modul Pertemuan 12).
-     *
-     * Isi kolom foto:
-     * - kosong           -> gambar placeholder
-     * - bawaan/xxx.jpg   -> foto yang kamu taruh sendiri di public/img/kamar/xxx.jpg
-     * - kamar/abc123.jpg -> hasil upload admin (storage/app/public/kamar)
-     */
+    
     public function getFotoUrlAttribute(): string
     {
         $placeholder = asset('img/placeholder-kamar.svg');

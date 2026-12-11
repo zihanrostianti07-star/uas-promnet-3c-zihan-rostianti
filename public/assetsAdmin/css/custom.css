@@ -1,7 +1,4 @@
-/* Tambahan kecil di atas template Spark Admin (dipanggil setelah main.css) */
-
-/* Varian badge status reservasi (template hanya punya success, pending, failed) */
-.badge-table.info {
+.badge-table.info { 
     background-color: rgba(59, 130, 246, 0.1);
     color: #3b82f6;
 }

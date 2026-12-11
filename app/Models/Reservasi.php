@@ -76,9 +76,7 @@ class Reservasi extends Model
         return in_array($this->status, ['menunggu', 'dikonfirmasi']);
     }
 
-    /**
-     * Mengembalikan stok kamar saat reservasi dibatalkan / selesai (tamu check-out).
-     */
+
     public function kembalikanStok(): void
     {
         foreach ($this->detail()->with('kamar')->get() as $item) {
